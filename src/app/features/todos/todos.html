@@ -1,0 +1,16 @@
+<h2>Todos</h2>
+
+<form (ngSubmit)="onAdd()">
+  <input [(ngModel)]="draft" name="draft" placeholder="Nouvelle tâche" />
+  <button type="submit">Ajouter</button>
+</form>
+@if(error) {
+
+<p style="color: #c00">{{ error }}</p>
+}
+
+<ul>
+  @for (t of todos(); track t.id) {
+  <li>{{ t.title }}</li>
+  }
+</ul>

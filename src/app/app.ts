@@ -1,11 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Todos } from './features/todos/todos';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [Todos],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
 })
 export class App {
   protected readonly title = signal('mini-todos');
